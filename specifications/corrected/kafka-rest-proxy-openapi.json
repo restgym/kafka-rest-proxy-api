@@ -15,8 +15,9 @@
   },
   "servers": [
     {
-      "url": "http://localhost:9090",
-      "description": "Kafka REST Proxy standalone with embedded Kafka"
+      "url": "http://localhost:8082",
+      "x-audience": "component-internal",
+      "description": "Kafka REST Proxy. See https://docs.confluent.io/current/kafka-rest/index.html."
     }
   ],
   "paths": {
@@ -77,6 +78,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -103,7 +107,7 @@
           "$ref": "#/components/requestBodies/BatchCreateAclRequest"
         },
         "responses": {
-          "201": {
+          "204": {
             "description": "Created"
           },
           "400": {
@@ -114,6 +118,12 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -173,6 +183,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -203,6 +216,12 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -255,6 +274,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -289,6 +311,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -328,6 +353,12 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -366,6 +397,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -397,6 +431,12 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -424,6 +464,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -459,6 +502,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -498,6 +544,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -532,6 +581,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -570,6 +622,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -612,6 +667,12 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -653,6 +714,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -683,6 +747,12 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -709,6 +779,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -749,6 +822,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -783,6 +859,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -822,6 +901,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -859,6 +941,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -898,6 +983,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -935,6 +1023,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -980,6 +1071,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -1020,6 +1114,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -1062,6 +1159,9 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -1111,6 +1211,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -1146,13 +1249,27 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
           "5XX": {
             "$ref": "#/components/responses/ServerErrorResponse"
           }
-        }
+        },
+        "parameters": [
+          {
+            "name": "includeAuthorizedOperations",
+            "description": "Specify if authorized operations should be included in the response.",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean"
+            }
+          }
+        ]
       },
       "post": {
         "summary": "Create Topic",
@@ -1179,6 +1296,12 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -1256,6 +1379,12 @@
           },
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -1373,6 +1502,9 @@
           "404": {
             "$ref": "#/components/responses/NotFoundErrorResponse"
           },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -1451,6 +1583,9 @@
           "404": {
             "$ref": "#/components/responses/NotFoundErrorResponse"
           },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -1469,55 +1604,6 @@
         "responses": {
           "204": {
             "description": "No Content"
-          },
-          "400": {
-            "$ref": "#/components/responses/BadRequestErrorResponse"
-          },
-          "401": {
-            "$ref": "#/components/responses/UnauthorizedErrorResponse"
-          },
-          "403": {
-            "$ref": "#/components/responses/ForbiddenErrorResponse"
-          },
-          "404": {
-            "$ref": "#/components/responses/NotFoundErrorResponse"
-          },
-          "429": {
-            "$ref": "#/components/responses/TooManyRequestsErrorResponse"
-          },
-          "5XX": {
-            "$ref": "#/components/responses/ServerErrorResponse"
-          }
-        }
-      }
-    },
-    "/v3/clusters/{cluster_id}/topics/{topic_name}/partitions/{partition_id}/offset": {
-      "parameters": [
-        {
-          "$ref": "#/components/parameters/ClusterId"
-        },
-        {
-          "$ref": "#/components/parameters/TopicName"
-        },
-        {
-          "$ref": "#/components/parameters/PartitionId"
-        }
-      ],
-      "get": {
-        "summary": "List Partition Offsets",
-        "operationId": "listKafkaPartitionOffsets",
-        "description": "[![Generally Available](https://img.shields.io/badge/Lifecycle%20Stage-Generally%20Available-%2345c6e8)](#section/Versioning/API-Lifecycle-Policy)\n\nReturn the earliest and latest offsets of a partition with the given `partition_id`.",
-        "tags": [
-          "Partition (v3)"
-        ],
-        "parameters": [
-          {
-            "$ref": "#/components/parameters/OffsetType"
-          }
-        ],
-        "responses": {
-          "200": {
-            "$ref": "#/components/responses/ListPartitionOffsetsResponse"
           },
           "400": {
             "$ref": "#/components/responses/BadRequestErrorResponse"
@@ -1865,6 +1951,9 @@
           "403": {
             "$ref": "#/components/responses/ForbiddenErrorResponse"
           },
+          "404": {
+            "$ref": "#/components/responses/NotFoundErrorResponse"
+          },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
           },
@@ -1886,7 +1975,7 @@
       "post": {
         "summary": "Produce Records",
         "operationId": "produceRecord",
-        "description": "[![Generally Available](https://img.shields.io/badge/Lifecycle%20Stage-Generally%20Available-%2345c6e8)](#section/Versioning/API-Lifecycle-Policy)\n\nProduce records to the given topic, returning delivery reports for each\n            record produced. This API can be used in streaming mode by setting \"Transfer-Encoding:\n            chunked\" header. For as long as the connection is kept open, the server will\n            keep accepting records. Records are streamed to and from the server as Concatenated \n            JSON. For each record sent to the server, the server will\n            asynchronously send back a delivery report, in the same order, each with its own\n            error_code. An error_code of 200 indicates success. The HTTP status code will be HTTP \n            200 OK as long as the connection is successfully established. To identify records\n            that have encountered an error, check the error_code of each delivery report.\n\nNote that the cluster_id is validated only when running in Confluent\nCloud.",
+        "description": "[![Generally Available](https://img.shields.io/badge/Lifecycle%20Stage-Generally%20Available-%2345c6e8)](#section/Versioning/API-Lifecycle-Policy)\n\nProduce records to the given topic, returning delivery reports for each\n            record produced. This API can be used in streaming mode by setting \"Transfer-Encoding:\n            chunked\" header. For as long as the connection is kept open, the server will\n            keep accepting records. Records are streamed to and from the server as Concatenated \n            JSON. For each record sent to the server, the server will\n            asynchronously send back a delivery report, in the same order, each with its own\n            error_code. An error_code of 200 indicates success. The HTTP status code will be HTTP \n            200 OK as long as the connection is successfully established. To identify records\n            that have encountered an error, check the error_code of each delivery report.",
         "tags": [
           "Records (v3)"
         ],
@@ -1897,9 +1986,6 @@
           "200": {
             "$ref": "#/components/responses/ProduceResponse"
           },
-          "400": {
-            "$ref": "#/components/responses/BadRequestErrorResponse_ProduceRecords"
-          },
           "401": {
             "$ref": "#/components/responses/UnauthorizedErrorResponse"
           },
@@ -1908,9 +1994,6 @@
           },
           "404": {
             "$ref": "#/components/responses/NotFoundErrorResponse"
-          },
-          "413": {
-            "$ref": "#/components/responses/RequestEntityTooLargeErrorResponse"
           },
           "415": {
             "$ref": "#/components/responses/UnsupportedMediaTypeErrorResponse"
@@ -1951,7 +2034,7 @@
             "$ref": "#/components/responses/ProduceBatchResponse"
           },
           "400": {
-            "$ref": "#/components/responses/BadRequestErrorResponse_ProduceRecords"
+            "$ref": "#/components/responses/BadRequestErrorResponse"
           },
           "401": {
             "$ref": "#/components/responses/UnauthorizedErrorResponse"
@@ -1964,6 +2047,9 @@
           },
           "415": {
             "$ref": "#/components/responses/UnsupportedMediaTypeErrorResponse"
+          },
+          "422": {
+            "$ref": "#/components/responses/UnprocessableEntityErrorResponse"
           },
           "429": {
             "$ref": "#/components/responses/TooManyRequestsErrorResponse"
@@ -2133,15 +2219,6 @@
         "required": false,
         "schema": {
           "type": "boolean"
-        }
-      },
-      "OffsetType": {
-        "name": "offset_type",
-        "description": "Specify the offset type to be fetched for a given partition",
-        "in": "query",
-        "required": false,
-        "schema": {
-          "type": "string"
         }
       },
       "PartitionId": {
@@ -2871,8 +2948,6 @@
               "is_simple",
               "partition_assignor",
               "state",
-              "type",
-              "is_mixed_consumer_group",
               "coordinator",
               "consumers",
               "lag_summary"
@@ -2892,12 +2967,6 @@
               },
               "state": {
                 "$ref": "#/components/schemas/ConsumerGroupState"
-              },
-              "type": {
-                "$ref": "#/components/schemas/ConsumerGroupType"
-              },
-              "is_mixed_consumer_group": {
-                "type": "boolean"
               },
               "coordinator": {
                 "$ref": "#/components/schemas/Relationship"
@@ -2939,20 +3008,9 @@
           "UNKNOWN",
           "PREPARING_REBALANCE",
           "COMPLETING_REBALANCE",
-          "ASSIGNING",
-          "RECONCILING",
           "STABLE",
           "DEAD",
           "EMPTY"
-        ]
-      },
-      "ConsumerGroupType": {
-        "type": "string",
-        "x-extensible-enum": [
-          "UNKNOWN",
-          "CLASSIC",
-          "CONSUMER",
-          "SHARE"
         ]
       },
       "ConsumerLagData": {
@@ -3163,42 +3221,6 @@
                 "items": {
                   "$ref": "#/components/schemas/PartitionData"
                 }
-              }
-            }
-          }
-        ]
-      },
-      "PartitionWithOffsetsData": {
-        "allOf": [
-          {
-            "$ref": "#/components/schemas/Resource"
-          },
-          {
-            "type": "object",
-            "required": [
-              "cluster_id",
-              "topic_name",
-              "partition_id",
-              "earliest_offset",
-              "latest_offset"
-            ],
-            "properties": {
-              "cluster_id": {
-                "type": "string"
-              },
-              "topic_name": {
-                "type": "string"
-              },
-              "partition_id": {
-                "type": "integer"
-              },
-              "earliest_offset": {
-                "type": "integer",
-                "format": "int64"
-              },
-              "latest_offset": {
-                "type": "integer",
-                "format": "int64"
               }
             }
           }
@@ -3855,7 +3877,8 @@
               ]
             }
           }
-        }
+        },
+        "required": true
       },
       "AlterClusterConfigBatchRequest": {
         "description": "The alter cluster configuration parameter batch request.",
@@ -3877,7 +3900,8 @@
               ]
             }
           }
-        }
+        },
+        "required": true
       },
       "AlterTopicConfigBatchRequest": {
         "description": "The alter topic configuration parameter batch request.",
@@ -3918,7 +3942,8 @@
               }
             }
           }
-        }
+        },
+        "required": true
       },
       "CreateAclRequest": {
         "description": "The ACL creation request.",
@@ -3937,7 +3962,8 @@
               "permission": "DENY"
             }
           }
-        }
+        },
+        "required": true
       },
       "BatchCreateAclRequest": {
         "description": "The batch ACL creation request.",
@@ -3969,7 +3995,8 @@
               ]
             }
           }
-        }
+        },
+        "required": true
       },
       "CreateTopicRequest": {
         "description": "The topic creation request.",
@@ -4035,7 +4062,8 @@
               }
             }
           }
-        }
+        },
+        "required": true
       },
       "ProduceBatchRequest": {
         "description": "A batch of records to be produced to Kafka. The delivery reports are sent in the response in the same order as the records in the request.",
@@ -4068,7 +4096,8 @@
               }
             }
           }
-        }
+        },
+        "required": true
       },
       "ProduceRequest": {
         "description": "A single record to be produced to Kafka. To produce multiple records in the same request, simply concatenate the records. The delivery reports are concatenated in the same order as the records are sent.",
@@ -4203,7 +4232,8 @@
               "value": "gzip"
             }
           }
-        }
+        },
+        "required": true
       },
       "UpdateClusterConfigRequest": {
         "description": "The cluster configuration parameter update request.",
@@ -4216,7 +4246,8 @@
               "value": "gzip"
             }
           }
-        }
+        },
+        "required": true
       },
       "UpdateTopicConfigRequest": {
         "description": "The topic configuration parameter update request.",
@@ -4229,7 +4260,8 @@
               "value": "gzip"
             }
           }
-        }
+        },
+        "required": true
       },
       "UpdatePartitionCountRequest": {
         "description": "The number of partitions to increase the partition count to.",
@@ -4242,7 +4274,8 @@
               "partitions_count": 10
             }
           }
-        }
+        },
+        "required": true
       }
     },
     "responses": {
@@ -4516,8 +4549,6 @@
               "is_simple": false,
               "partition_assignor": "org.apache.kafka.clients.consumer.RoundRobinAssignor",
               "state": "STABLE",
-              "type": "CLASSIC",
-              "is_mixed_consumer_group": false,
               "coordinator": {
                 "related": "https://pkc-00000.region.provider.confluent.cloud/kafka/v3/clusters/cluster-1/brokers/1"
               },
@@ -5209,8 +5240,6 @@
                   "is_simple": false,
                   "partition_assignor": "org.apache.kafka.clients.consumer.RoundRobinAssignor",
                   "state": "STABLE",
-                  "type": "CLASSIC",
-                  "is_mixed_consumer_group": false,
                   "coordinator": {
                     "related": "https://pkc-00000.region.provider.confluent.cloud/kafka/v3/clusters/cluster-1/brokers/1"
                   },
@@ -5232,8 +5261,6 @@
                   "is_simple": false,
                   "partition_assignor": "org.apache.kafka.clients.consumer.StickyAssignor",
                   "state": "PREPARING_REBALANCE",
-                  "type": "CLASSIC",
-                  "is_mixed_consumer_group": false,
                   "coordinator": {
                     "related": "https://pkc-00000.region.provider.confluent.cloud/kafka/v3/clusters/cluster-1/brokers/2"
                   },
@@ -5255,8 +5282,6 @@
                   "is_simple": false,
                   "partition_assignor": "org.apache.kafka.clients.consumer.RangeAssignor",
                   "state": "DEAD",
-                  "type": "CLASSIC",
-                  "is_mixed_consumer_group": false,
                   "coordinator": {
                     "related": "https://pkc-00000.region.provider.confluent.cloud/kafka/v3/clusters/cluster-1/brokers/3"
                   },
@@ -5402,28 +5427,6 @@
                   }
                 }
               ]
-            }
-          }
-        }
-      },
-      "ListPartitionOffsetsResponse": {
-        "description": "The earliest and latest offsets of a partition",
-        "content": {
-          "application/json": {
-            "schema": {
-              "$ref": "#/components/schemas/PartitionWithOffsetsData"
-            },
-            "example": {
-              "kind": "KafkaPartitionWithOffsets",
-              "metadata": {
-                "self": "https://pkc-00000.region.provider.confluent.cloud/kafka/v3/clusters/cluster-1/topics/topic-1/partitions/1/offset",
-                "resource_name": "crn:///kafka=cluster-1/topic=topic-1/partition=1/offset"
-              },
-              "cluster_id": "cluster-1",
-              "topic_name": "topic-1",
-              "partition_id": 1,
-              "earliest_offset": "10L",
-              "latest_offset": "100L"
             }
           }
         }
@@ -6121,25 +6124,6 @@
           }
         }
       },
-      "BadRequestErrorResponse_ProduceRecords": {
-        "description": "Indicates a bad request error. It could be caused by an unexpected request body format or other forms of request validation failure.",
-        "content": {
-          "application/json": {
-            "schema": {
-              "$ref": "#/components/schemas/Error"
-            },
-            "examples": {
-              "header_not_base64_encoded": {
-                "description": "Thrown when headers in the produce-record are not base64 encoded.",
-                "value": {
-                  "error_code": 400,
-                  "message": "Cannot deserialize value of type `byte[]` from String \"\": Unexpected end of base64-encoded String: base64 variant 'MIME-NO-LINEFEEDS' expects padding (one or more '=' characters) at the end. This Base64Variant might have been incorrectly configured"
-                }
-              }
-            }
-          }
-        }
-      },
       "UnprocessableEntity_ProduceRecord": {
         "description": "Indicates a bad request error. It could be caused by an unexpected request body format or other forms of request validation failure.",
         "content": {
@@ -6263,25 +6247,6 @@
           }
         }
       },
-      "RequestEntityTooLargeErrorResponse": {
-        "description": "This implies the client is sending a request payload that is larger than the maximum message size the server can accept.",
-        "content": {
-          "application/json": {
-            "schema": {
-              "$ref": "#/components/schemas/Error"
-            },
-            "examples": {
-              "produce_records_expects_json": {
-                "description": "Thrown by /records API if payload size exceeds the message max size",
-                "value": {
-                  "error_code": 413,
-                  "message": "The request included a message larger than the maximum message size the server can accept."
-                }
-              }
-            }
-          }
-        }
-      },
       "UnsupportedMediaTypeErrorResponse": {
         "description": "This implies the client is sending the request payload format in an unsupported format.",
         "content": {
@@ -6316,6 +6281,20 @@
                   "message": "Internal Server Error"
                 }
               }
+            }
+          }
+        }
+      },
+      "UnprocessableEntityErrorResponse": {
+        "description": "Indicates a body that is missing, empty, or with unknown fields.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            },
+            "example": {
+              "error_code": 42206,
+              "message": "Payload error. Null input provided. Data is required."
             }
           }
         }
